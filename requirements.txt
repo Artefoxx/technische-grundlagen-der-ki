@@ -3,3 +3,7 @@ matplotlib
 opencv-python
 openpyxl
 jupyter
+
+scipy
+sounddevice
+pandas

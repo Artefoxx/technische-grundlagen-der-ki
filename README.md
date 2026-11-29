@@ -17,7 +17,6 @@ Kalibrierung und Auswertung eines Infrarot-Abstandssensors.
 
 **Technologien:** Python, NumPy, Matplotlib, OpenPyXL
 
-*Durchgeführt zusammen mit Rostyslav Yefremov.*
 
 ### Versuch 2 – Bildverarbeitung
 
@@ -29,6 +28,21 @@ Analyse und Korrektur digitaler Bilder.
 - Erkennung und Analyse fehlerhafter Pixel
 
 **Technologien:** Python, NumPy, OpenCV, Matplotlib
+
+### Versuch 3 – Fourieranalyse und Spracherkennung
+
+Analyse akustischer Signale und Entwicklung eines
+prototypenbasierten Spracherkenners für vier Sprachbefehle.
+
+- Frequenzanalyse akustischer Signale mittels FFT
+- Digitale Signalverarbeitung mit Triggerfunktion und Zero-Padding
+- Windowing mit Gaußscher Fensterfunktion und überlappenden Fenstern
+- Resampling von Audiosignalen
+- Erstellung von Referenzspektren aus Trainingsdaten
+- Implementierung der Bravais-Pearson-Korrelation
+- Evaluation anhand unabhängiger Testdatensätze und Konfusionsmatrizen
+
+**Technologien:** Python, NumPy, SciPy, Matplotlib, SoundDevice
 
 ## Ausführung
 
