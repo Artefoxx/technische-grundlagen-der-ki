@@ -44,6 +44,22 @@ prototypenbasierten Spracherkenners für vier Sprachbefehle.
 
 **Technologien:** Python, NumPy, SciPy, Matplotlib, SoundDevice
 
+### Versuch 4 – Lineare zeitinvariante Systeme
+
+Untersuchung linearer zeitinvarianter Systeme im Zeit- und Frequenzbereich.
+
+- Analyse der Sprungantwort anhand gemessener Spannungsverläufe
+- Bestimmung der Impulsantwort durch numerische Differentiation
+- Berechnung des Frequenzgangs mittels Fouriertransformation
+- Darstellung des Amplituden- und Phasengangs im Bode-Diagramm
+- Digitale Filterung von Audio- und Bildsignalen im Frequenzbereich
+- Rekonstruktion gefilterter Signale mittels inverser Fouriertransformation
+
+**Technologien:** Python, NumPy, SciPy, Matplotlib, Pandas
+
+**Hinweis:** Die verwendete Musikdatei ist nicht im Repository enthalten.
+Für die Audioverarbeitung muss eine eigene Audiodatei bereitgestellt werden.
+
 ## Ausführung
 
 Voraussetzungen: Python 3 und Jupyter Notebook.
